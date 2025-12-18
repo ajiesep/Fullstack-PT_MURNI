@@ -1,0 +1,1035 @@
+[2025-12-17 14:10:29] local.ERROR: View path not found. {"exception":"[object] (RuntimeException(code: 0): View path not found. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console\\ViewClearCommand.php:59)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(36): Illuminate\\Foundation\\Console\\ViewClearCommand->handle()
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Util.php(41): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(93): Illuminate\\Container\\Util::unwrapIfClosure(Object(Closure))
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(37): Illuminate\\Container\\BoundMethod::callBoundMethod(Object(Illuminate\\Foundation\\Application), Array, Object(Closure))
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(662): Illuminate\\Container\\BoundMethod::call(Object(Illuminate\\Foundation\\Application), Array, Array, NULL)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Command.php(211): Illuminate\\Container\\Container->call(Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Command\\Command.php(326): Illuminate\\Console\\Command->execute(Object(Symfony\\Component\\Console\\Input\\ArrayInput), Object(Illuminate\\Console\\OutputStyle))
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Command.php(181): Symfony\\Component\\Console\\Command\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArrayInput), Object(Illuminate\\Console\\OutputStyle))
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Concerns\\CallsCommands.php(68): Illuminate\\Console\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArrayInput), Object(Symfony\\Component\\Console\\Output\\NullOutput))
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Concerns\\CallsCommands.php(40): Illuminate\\Console\\Command->runCommand('view:clear', Array, Object(Symfony\\Component\\Console\\Output\\NullOutput))
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console\\OptimizeClearCommand.php(36): Illuminate\\Console\\Command->callSilent('view:clear')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\View\\Components\\Task.php(37): Illuminate\\Foundation\\Console\\OptimizeClearCommand->Illuminate\\Foundation\\Console\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\View\\Components\\Factory.php(58): Illuminate\\Console\\View\\Components\\Task->render('views', Object(Closure))
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console\\OptimizeClearCommand.php(41): Illuminate\\Console\\View\\Components\\Factory->__call('task', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Collections\\Traits\\EnumeratesValues.php(240): Illuminate\\Foundation\\Console\\OptimizeClearCommand->Illuminate\\Foundation\\Console\\{closure}(Object(Closure), 'views')
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console\\OptimizeClearCommand.php(41): Illuminate\\Support\\Collection->each(Object(Closure))
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(36): Illuminate\\Foundation\\Console\\OptimizeClearCommand->handle()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Util.php(41): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(93): Illuminate\\Container\\Util::unwrapIfClosure(Object(Closure))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(37): Illuminate\\Container\\BoundMethod::callBoundMethod(Object(Illuminate\\Foundation\\Application), Array, Object(Closure))
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(662): Illuminate\\Container\\BoundMethod::call(Object(Illuminate\\Foundation\\Application), Array, Array, NULL)
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Command.php(211): Illuminate\\Container\\Container->call(Array)
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Command\\Command.php(326): Illuminate\\Console\\Command->execute(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Illuminate\\Console\\OutputStyle))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Command.php(181): Symfony\\Component\\Console\\Command\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Illuminate\\Console\\OutputStyle))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(1106): Illuminate\\Console\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(324): Symfony\\Component\\Console\\Application->doRunCommand(Object(Illuminate\\Foundation\\Console\\OptimizeClearCommand), Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(175): Symfony\\Component\\Console\\Application->doRun(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console\\Kernel.php(201): Symfony\\Component\\Console\\Application->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#29 {main}
+"} 
+[2025-12-18 14:11:52] local.ERROR: Route [contact.index] not defined. {"view":{"view":"C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\layouts\\app.blade.php","data":{"errors":"<pre class=sf-dump id=sf-dump-45137832 data-indent-pad=\"  \"><span class=sf-dump-note>Illuminate\\Support\\ViewErrorBag</span> {<a class=sf-dump-ref>#1034</a><samp data-depth=1 class=sf-dump-expanded>
+  #<span class=sf-dump-protected title=\"Protected property\">bags</span>: []
+</samp>}
+</pre><script>Sfdump(\"sf-dump-45137832\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","moduleManager":"<pre class=sf-dump id=sf-dump-1342737097 data-indent-pad=\"  \"><span class=sf-dump-note>App\\Services\\ModuleManager</span> {<a class=sf-dump-ref>#251</a><samp data-depth=1 class=sf-dump-expanded>
+  #<span class=sf-dump-protected title=\"Protected property\">modulesPath</span>: \"<span class=sf-dump-str title=\"61 characters\">C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\Modules</span>\"
+</samp>}
+</pre><script>Sfdump(\"sf-dump-1342737097\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","activeModules":"<pre class=sf-dump id=sf-dump-343042545 data-indent-pad=\"  \"><span class=sf-dump-note>array:1</span> [<samp data-depth=1 class=sf-dump-expanded>
+  <span class=sf-dump-index>0</span> => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+</samp>]
+</pre><script>Sfdump(\"sf-dump-343042545\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","allModules":"<pre class=sf-dump id=sf-dump-1331854904 data-indent-pad=\"  \"><span class=sf-dump-note>array:3</span> [<samp data-depth=1 class=sf-dump-expanded>
+  \"<span class=sf-dump-key>Blog</span>\" => <span class=sf-dump-note>array:12</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Blog Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"57 characters\">Sistem manajemen blog lengkap dengan kategori dan posting</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>blog.view</span>\" => \"<span class=sf-dump-str title=\"15 characters\">View Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.create</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Create Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.edit</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Edit Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.delete</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Delete Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.publish</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Publish Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.categories.view</span>\" => \"<span class=sf-dump-str title=\"20 characters\">View Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.create</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Create Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.edit</span>\" => \"<span class=sf-dump-str title=\"20 characters\">Edit Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.delete</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Delete Blog Categories</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"11 characters\">fas fa-blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"22 characters\">admin.blog.posts.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>100</span>
+      \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [ &#8230;3]
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"10 characters\">blog.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+    </samp>]
+    \"<span class=sf-dump-key>path</span>\" => \"<span class=sf-dump-str title=\"66 characters\">C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\Modules\\Blog</span>\"
+    \"<span class=sf-dump-key>installed</span>\" => <span class=sf-dump-const>true</span>
+    \"<span class=sf-dump-key>active</span>\" => <span class=sf-dump-const>true</span>
+  </samp>]
+  \"<span class=sf-dump-key>Contact</span>\" => <span class=sf-dump-note>array:12</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"7 characters\">Contact</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Contact Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"42 characters\">Contact form and message management system</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>contact.view</span>\" => \"<span class=sf-dump-str title=\"21 characters\">View Contact Messages</span>\"
+      \"<span class=sf-dump-key>contact.manage</span>\" => \"<span class=sf-dump-str title=\"23 characters\">Manage Contact Messages</span>\"
+      \"<span class=sf-dump-key>contact.delete</span>\" => \"<span class=sf-dump-str title=\"23 characters\">Delete Contact Messages</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:4</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"7 characters\">Contact</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"15 characters\">fas fa-envelope</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"28 characters\">admin.contact.messages.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>300</span>
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"7 characters\">Contact</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"13 characters\">contact.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>400</span>
+    </samp>]
+    \"<span class=sf-dump-key>path</span>\" => \"<span class=sf-dump-str title=\"69 characters\">C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\Modules\\Contact</span>\"
+    \"<span class=sf-dump-key>installed</span>\" => <span class=sf-dump-const>true</span>
+    \"<span class=sf-dump-key>active</span>\" => <span class=sf-dump-const>false</span>
+  </samp>]
+  \"<span class=sf-dump-key>Product</span>\" => <span class=sf-dump-note>array:12</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"7 characters\">Product</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Product Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"90 characters\">Complete product/service management system with categories, images, and inventory tracking</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>product.view</span>\" => \"<span class=sf-dump-str title=\"13 characters\">View Products</span>\"
+      \"<span class=sf-dump-key>product.create</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Create Products</span>\"
+      \"<span class=sf-dump-key>product.edit</span>\" => \"<span class=sf-dump-str title=\"13 characters\">Edit Products</span>\"
+      \"<span class=sf-dump-key>product.delete</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Delete Products</span>\"
+      \"<span class=sf-dump-key>product.manage_categories</span>\" => \"<span class=sf-dump-str title=\"25 characters\">Manage Product Categories</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"8 characters\">Products</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"19 characters\">fas fa-shopping-bag</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"28 characters\">admin.product.products.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+      \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [ &#8230;3]
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"8 characters\">Products</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"13 characters\">product.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>300</span>
+    </samp>]
+    \"<span class=sf-dump-key>path</span>\" => \"<span class=sf-dump-str title=\"69 characters\">C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\Modules\\Product</span>\"
+    \"<span class=sf-dump-key>installed</span>\" => <span class=sf-dump-const>false</span>
+    \"<span class=sf-dump-key>active</span>\" => <span class=sf-dump-const>false</span>
+  </samp>]
+</samp>]
+</pre><script>Sfdump(\"sf-dump-1331854904\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","activeModuleConfigs":"<pre class=sf-dump id=sf-dump-779267358 data-indent-pad=\"  \"><span class=sf-dump-note>array:1</span> [<samp data-depth=1 class=sf-dump-expanded>
+  \"<span class=sf-dump-key>Blog</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Blog Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"57 characters\">Sistem manajemen blog lengkap dengan kategori dan posting</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>blog.view</span>\" => \"<span class=sf-dump-str title=\"15 characters\">View Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.create</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Create Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.edit</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Edit Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.delete</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Delete Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.publish</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Publish Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.categories.view</span>\" => \"<span class=sf-dump-str title=\"20 characters\">View Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.create</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Create Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.edit</span>\" => \"<span class=sf-dump-str title=\"20 characters\">Edit Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.delete</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Delete Blog Categories</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"11 characters\">fas fa-blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"22 characters\">admin.blog.posts.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>100</span>
+      \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [ &#8230;3]
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"10 characters\">blog.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+    </samp>]
+  </samp>]
+</samp>]
+</pre><script>Sfdump(\"sf-dump-779267358\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","moduleName":"<pre class=sf-dump id=sf-dump-1144552260 data-indent-pad=\"  \">\"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+</pre><script>Sfdump(\"sf-dump-1144552260\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","config":"<pre class=sf-dump id=sf-dump-250856358 data-indent-pad=\"  \"><span class=sf-dump-note>array:9</span> [<samp data-depth=1 class=sf-dump-expanded>
+  \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+  \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Blog Management</span>\"
+  \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"57 characters\">Sistem manajemen blog lengkap dengan kategori dan posting</span>\"
+  \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+  \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+  \"<span class=sf-dump-key>dependencies</span>\" => []
+  \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>blog.view</span>\" => \"<span class=sf-dump-str title=\"15 characters\">View Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.create</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Create Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.edit</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Edit Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.delete</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Delete Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.publish</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Publish Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.categories.view</span>\" => \"<span class=sf-dump-str title=\"20 characters\">View Blog Categories</span>\"
+    \"<span class=sf-dump-key>blog.categories.create</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Create Blog Categories</span>\"
+    \"<span class=sf-dump-key>blog.categories.edit</span>\" => \"<span class=sf-dump-str title=\"20 characters\">Edit Blog Categories</span>\"
+    \"<span class=sf-dump-key>blog.categories.delete</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Delete Blog Categories</span>\"
+  </samp>]
+  \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"11 characters\">fas fa-blog</span>\"
+    \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"22 characters\">admin.blog.posts.index</span>\"
+    \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>100</span>
+    \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      <span class=sf-dump-index>0</span> => <span class=sf-dump-note>array:2</span> [ &#8230;2]
+      <span class=sf-dump-index>1</span> => <span class=sf-dump-note>array:2</span> [ &#8230;2]
+      <span class=sf-dump-index>2</span> => <span class=sf-dump-note>array:2</span> [ &#8230;2]
+    </samp>]
+  </samp>]
+  \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"10 characters\">blog.index</span>\"
+    \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+  </samp>]
+</samp>]
+</pre><script>Sfdump(\"sf-dump-250856358\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","__currentLoopData":"<pre class=sf-dump id=sf-dump-620966292 data-indent-pad=\"  \"><span class=sf-dump-note>array:1</span> [<samp data-depth=1 class=sf-dump-expanded>
+  \"<span class=sf-dump-key>Blog</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Blog Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"57 characters\">Sistem manajemen blog lengkap dengan kategori dan posting</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>blog.view</span>\" => \"<span class=sf-dump-str title=\"15 characters\">View Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.create</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Create Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.edit</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Edit Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.delete</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Delete Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.publish</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Publish Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.categories.view</span>\" => \"<span class=sf-dump-str title=\"20 characters\">View Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.create</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Create Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.edit</span>\" => \"<span class=sf-dump-str title=\"20 characters\">Edit Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.delete</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Delete Blog Categories</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"11 characters\">fas fa-blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"22 characters\">admin.blog.posts.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>100</span>
+      \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [ &#8230;3]
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"10 characters\">blog.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+    </samp>]
+  </samp>]
+</samp>]
+</pre><script>Sfdump(\"sf-dump-620966292\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","loop":"<pre class=sf-dump id=sf-dump-656674584 data-indent-pad=\"  \"><span class=sf-dump-const>null</span>
+</pre><script>Sfdump(\"sf-dump-656674584\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+"}},"exception":"[object] (Spatie\\LaravelIgnition\\Exceptions\\ViewException(code: 0): Route [contact.index] not defined. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\UrlGenerator.php:477)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(811): Illuminate\\Routing\\UrlGenerator->route('contact.index', Array, true)
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\layouts\\app.blade.php(122): route('contact.index')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\welcome.blade.php(183): Illuminate\\View\\View->render()
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(69): Illuminate\\View\\View->render()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(35): Illuminate\\Http\\Response->setContent(Object(Illuminate\\View\\View))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(918): Illuminate\\Http\\Response->__construct(Object(Illuminate\\View\\View), 200, Array)
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(885): Illuminate\\Routing\\Router::toResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(806): Illuminate\\Routing\\Router->prepareResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(78): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#31 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#32 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#33 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#34 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#35 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#38 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(784): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#39 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(748): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#40 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(737): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#41 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(200): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#42 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#43 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#44 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#45 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#46 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#47 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#49 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#50 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(99): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#52 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#53 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#54 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#59 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#60 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\public\\index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#61 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(16): require_once('C:\\\\laragon\\\\www\\\\...')
+#62 {main}
+
+[previous exception] [object] (Symfony\\Component\\Routing\\Exception\\RouteNotFoundException(code: 0): Route [contact.index] not defined. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\UrlGenerator.php:477)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(811): Illuminate\\Routing\\UrlGenerator->route('contact.index', Array, true)
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\storage\\framework\\views\\03425c696b26298778a1cf5630dc44e8.php(126): route('contact.index')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\storage\\framework\\views\\f944f52934cc4b7997e94e0b9d226266.php(183): Illuminate\\View\\View->render()
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(69): Illuminate\\View\\View->render()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(35): Illuminate\\Http\\Response->setContent(Object(Illuminate\\View\\View))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(918): Illuminate\\Http\\Response->__construct(Object(Illuminate\\View\\View), 200, Array)
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(885): Illuminate\\Routing\\Router::toResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(806): Illuminate\\Routing\\Router->prepareResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(78): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#31 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#32 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#33 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#34 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#35 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#38 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(784): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#39 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(748): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#40 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(737): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#41 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(200): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#42 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#43 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#44 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#45 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#46 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#47 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#49 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#50 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(99): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#52 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#53 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#54 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#59 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#60 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\public\\index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#61 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(16): require_once('C:\\\\laragon\\\\www\\\\...')
+#62 {main}
+"} 
+[2025-12-18 14:12:04] local.ERROR: Route [contact.index] not defined. {"view":{"view":"C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\layouts\\app.blade.php","data":{"errors":"<pre class=sf-dump id=sf-dump-1639269786 data-indent-pad=\"  \"><span class=sf-dump-note>Illuminate\\Support\\ViewErrorBag</span> {<a class=sf-dump-ref>#1034</a><samp data-depth=1 class=sf-dump-expanded>
+  #<span class=sf-dump-protected title=\"Protected property\">bags</span>: []
+</samp>}
+</pre><script>Sfdump(\"sf-dump-1639269786\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","moduleManager":"<pre class=sf-dump id=sf-dump-949798838 data-indent-pad=\"  \"><span class=sf-dump-note>App\\Services\\ModuleManager</span> {<a class=sf-dump-ref>#251</a><samp data-depth=1 class=sf-dump-expanded>
+  #<span class=sf-dump-protected title=\"Protected property\">modulesPath</span>: \"<span class=sf-dump-str title=\"61 characters\">C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\Modules</span>\"
+</samp>}
+</pre><script>Sfdump(\"sf-dump-949798838\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","activeModules":"<pre class=sf-dump id=sf-dump-1064113594 data-indent-pad=\"  \"><span class=sf-dump-note>array:1</span> [<samp data-depth=1 class=sf-dump-expanded>
+  <span class=sf-dump-index>0</span> => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+</samp>]
+</pre><script>Sfdump(\"sf-dump-1064113594\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","allModules":"<pre class=sf-dump id=sf-dump-523670380 data-indent-pad=\"  \"><span class=sf-dump-note>array:3</span> [<samp data-depth=1 class=sf-dump-expanded>
+  \"<span class=sf-dump-key>Blog</span>\" => <span class=sf-dump-note>array:12</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Blog Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"57 characters\">Sistem manajemen blog lengkap dengan kategori dan posting</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>blog.view</span>\" => \"<span class=sf-dump-str title=\"15 characters\">View Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.create</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Create Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.edit</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Edit Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.delete</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Delete Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.publish</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Publish Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.categories.view</span>\" => \"<span class=sf-dump-str title=\"20 characters\">View Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.create</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Create Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.edit</span>\" => \"<span class=sf-dump-str title=\"20 characters\">Edit Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.delete</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Delete Blog Categories</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"11 characters\">fas fa-blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"22 characters\">admin.blog.posts.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>100</span>
+      \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [ &#8230;3]
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"10 characters\">blog.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+    </samp>]
+    \"<span class=sf-dump-key>path</span>\" => \"<span class=sf-dump-str title=\"66 characters\">C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\Modules\\Blog</span>\"
+    \"<span class=sf-dump-key>installed</span>\" => <span class=sf-dump-const>true</span>
+    \"<span class=sf-dump-key>active</span>\" => <span class=sf-dump-const>true</span>
+  </samp>]
+  \"<span class=sf-dump-key>Contact</span>\" => <span class=sf-dump-note>array:12</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"7 characters\">Contact</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Contact Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"42 characters\">Contact form and message management system</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>contact.view</span>\" => \"<span class=sf-dump-str title=\"21 characters\">View Contact Messages</span>\"
+      \"<span class=sf-dump-key>contact.manage</span>\" => \"<span class=sf-dump-str title=\"23 characters\">Manage Contact Messages</span>\"
+      \"<span class=sf-dump-key>contact.delete</span>\" => \"<span class=sf-dump-str title=\"23 characters\">Delete Contact Messages</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:4</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"7 characters\">Contact</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"15 characters\">fas fa-envelope</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"28 characters\">admin.contact.messages.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>300</span>
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"7 characters\">Contact</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"13 characters\">contact.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>400</span>
+    </samp>]
+    \"<span class=sf-dump-key>path</span>\" => \"<span class=sf-dump-str title=\"69 characters\">C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\Modules\\Contact</span>\"
+    \"<span class=sf-dump-key>installed</span>\" => <span class=sf-dump-const>true</span>
+    \"<span class=sf-dump-key>active</span>\" => <span class=sf-dump-const>false</span>
+  </samp>]
+  \"<span class=sf-dump-key>Product</span>\" => <span class=sf-dump-note>array:12</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"7 characters\">Product</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Product Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"90 characters\">Complete product/service management system with categories, images, and inventory tracking</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>product.view</span>\" => \"<span class=sf-dump-str title=\"13 characters\">View Products</span>\"
+      \"<span class=sf-dump-key>product.create</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Create Products</span>\"
+      \"<span class=sf-dump-key>product.edit</span>\" => \"<span class=sf-dump-str title=\"13 characters\">Edit Products</span>\"
+      \"<span class=sf-dump-key>product.delete</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Delete Products</span>\"
+      \"<span class=sf-dump-key>product.manage_categories</span>\" => \"<span class=sf-dump-str title=\"25 characters\">Manage Product Categories</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"8 characters\">Products</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"19 characters\">fas fa-shopping-bag</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"28 characters\">admin.product.products.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+      \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [ &#8230;3]
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"8 characters\">Products</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"13 characters\">product.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>300</span>
+    </samp>]
+    \"<span class=sf-dump-key>path</span>\" => \"<span class=sf-dump-str title=\"69 characters\">C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\Modules\\Product</span>\"
+    \"<span class=sf-dump-key>installed</span>\" => <span class=sf-dump-const>false</span>
+    \"<span class=sf-dump-key>active</span>\" => <span class=sf-dump-const>false</span>
+  </samp>]
+</samp>]
+</pre><script>Sfdump(\"sf-dump-523670380\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","activeModuleConfigs":"<pre class=sf-dump id=sf-dump-1107230846 data-indent-pad=\"  \"><span class=sf-dump-note>array:1</span> [<samp data-depth=1 class=sf-dump-expanded>
+  \"<span class=sf-dump-key>Blog</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Blog Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"57 characters\">Sistem manajemen blog lengkap dengan kategori dan posting</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>blog.view</span>\" => \"<span class=sf-dump-str title=\"15 characters\">View Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.create</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Create Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.edit</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Edit Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.delete</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Delete Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.publish</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Publish Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.categories.view</span>\" => \"<span class=sf-dump-str title=\"20 characters\">View Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.create</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Create Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.edit</span>\" => \"<span class=sf-dump-str title=\"20 characters\">Edit Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.delete</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Delete Blog Categories</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"11 characters\">fas fa-blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"22 characters\">admin.blog.posts.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>100</span>
+      \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [ &#8230;3]
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"10 characters\">blog.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+    </samp>]
+  </samp>]
+</samp>]
+</pre><script>Sfdump(\"sf-dump-1107230846\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","moduleName":"<pre class=sf-dump id=sf-dump-1722427096 data-indent-pad=\"  \">\"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+</pre><script>Sfdump(\"sf-dump-1722427096\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","config":"<pre class=sf-dump id=sf-dump-2130340035 data-indent-pad=\"  \"><span class=sf-dump-note>array:9</span> [<samp data-depth=1 class=sf-dump-expanded>
+  \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+  \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Blog Management</span>\"
+  \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"57 characters\">Sistem manajemen blog lengkap dengan kategori dan posting</span>\"
+  \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+  \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+  \"<span class=sf-dump-key>dependencies</span>\" => []
+  \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>blog.view</span>\" => \"<span class=sf-dump-str title=\"15 characters\">View Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.create</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Create Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.edit</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Edit Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.delete</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Delete Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.publish</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Publish Blog Posts</span>\"
+    \"<span class=sf-dump-key>blog.categories.view</span>\" => \"<span class=sf-dump-str title=\"20 characters\">View Blog Categories</span>\"
+    \"<span class=sf-dump-key>blog.categories.create</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Create Blog Categories</span>\"
+    \"<span class=sf-dump-key>blog.categories.edit</span>\" => \"<span class=sf-dump-str title=\"20 characters\">Edit Blog Categories</span>\"
+    \"<span class=sf-dump-key>blog.categories.delete</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Delete Blog Categories</span>\"
+  </samp>]
+  \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"11 characters\">fas fa-blog</span>\"
+    \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"22 characters\">admin.blog.posts.index</span>\"
+    \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>100</span>
+    \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      <span class=sf-dump-index>0</span> => <span class=sf-dump-note>array:2</span> [ &#8230;2]
+      <span class=sf-dump-index>1</span> => <span class=sf-dump-note>array:2</span> [ &#8230;2]
+      <span class=sf-dump-index>2</span> => <span class=sf-dump-note>array:2</span> [ &#8230;2]
+    </samp>]
+  </samp>]
+  \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"10 characters\">blog.index</span>\"
+    \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+  </samp>]
+</samp>]
+</pre><script>Sfdump(\"sf-dump-2130340035\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","__currentLoopData":"<pre class=sf-dump id=sf-dump-1207510552 data-indent-pad=\"  \"><span class=sf-dump-note>array:1</span> [<samp data-depth=1 class=sf-dump-expanded>
+  \"<span class=sf-dump-key>Blog</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=2 class=sf-dump-compact>
+    \"<span class=sf-dump-key>name</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+    \"<span class=sf-dump-key>display_name</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Blog Management</span>\"
+    \"<span class=sf-dump-key>description</span>\" => \"<span class=sf-dump-str title=\"57 characters\">Sistem manajemen blog lengkap dengan kategori dan posting</span>\"
+    \"<span class=sf-dump-key>version</span>\" => \"<span class=sf-dump-str title=\"5 characters\">1.0.0</span>\"
+    \"<span class=sf-dump-key>author</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Ajiesep Web App</span>\"
+    \"<span class=sf-dump-key>dependencies</span>\" => []
+    \"<span class=sf-dump-key>permissions</span>\" => <span class=sf-dump-note>array:9</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>blog.view</span>\" => \"<span class=sf-dump-str title=\"15 characters\">View Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.create</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Create Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.edit</span>\" => \"<span class=sf-dump-str title=\"15 characters\">Edit Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.delete</span>\" => \"<span class=sf-dump-str title=\"17 characters\">Delete Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.publish</span>\" => \"<span class=sf-dump-str title=\"18 characters\">Publish Blog Posts</span>\"
+      \"<span class=sf-dump-key>blog.categories.view</span>\" => \"<span class=sf-dump-str title=\"20 characters\">View Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.create</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Create Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.edit</span>\" => \"<span class=sf-dump-str title=\"20 characters\">Edit Blog Categories</span>\"
+      \"<span class=sf-dump-key>blog.categories.delete</span>\" => \"<span class=sf-dump-str title=\"22 characters\">Delete Blog Categories</span>\"
+    </samp>]
+    \"<span class=sf-dump-key>admin_menu</span>\" => <span class=sf-dump-note>array:5</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>icon</span>\" => \"<span class=sf-dump-str title=\"11 characters\">fas fa-blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"22 characters\">admin.blog.posts.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>100</span>
+      \"<span class=sf-dump-key>children</span>\" => <span class=sf-dump-note>array:3</span> [ &#8230;3]
+    </samp>]
+    \"<span class=sf-dump-key>frontend_menu</span>\" => <span class=sf-dump-note>array:3</span> [<samp data-depth=3 class=sf-dump-compact>
+      \"<span class=sf-dump-key>title</span>\" => \"<span class=sf-dump-str title=\"4 characters\">Blog</span>\"
+      \"<span class=sf-dump-key>route</span>\" => \"<span class=sf-dump-str title=\"10 characters\">blog.index</span>\"
+      \"<span class=sf-dump-key>order</span>\" => <span class=sf-dump-num>200</span>
+    </samp>]
+  </samp>]
+</samp>]
+</pre><script>Sfdump(\"sf-dump-1207510552\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+","loop":"<pre class=sf-dump id=sf-dump-807112752 data-indent-pad=\"  \"><span class=sf-dump-const>null</span>
+</pre><script>Sfdump(\"sf-dump-807112752\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+"}},"exception":"[object] (Spatie\\LaravelIgnition\\Exceptions\\ViewException(code: 0): Route [contact.index] not defined. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\UrlGenerator.php:477)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(811): Illuminate\\Routing\\UrlGenerator->route('contact.index', Array, true)
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\layouts\\app.blade.php(122): route('contact.index')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\welcome.blade.php(183): Illuminate\\View\\View->render()
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(69): Illuminate\\View\\View->render()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(35): Illuminate\\Http\\Response->setContent(Object(Illuminate\\View\\View))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(918): Illuminate\\Http\\Response->__construct(Object(Illuminate\\View\\View), 200, Array)
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(885): Illuminate\\Routing\\Router::toResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(806): Illuminate\\Routing\\Router->prepareResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(78): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#31 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#32 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#33 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#34 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#35 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#38 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(784): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#39 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(748): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#40 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(737): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#41 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(200): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#42 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#43 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#44 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#45 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#46 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#47 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#49 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#50 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(99): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#52 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#53 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#54 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#59 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#60 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\public\\index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#61 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(16): require_once('C:\\\\laragon\\\\www\\\\...')
+#62 {main}
+
+[previous exception] [object] (Symfony\\Component\\Routing\\Exception\\RouteNotFoundException(code: 0): Route [contact.index] not defined. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\UrlGenerator.php:477)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(811): Illuminate\\Routing\\UrlGenerator->route('contact.index', Array, true)
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\storage\\framework\\views\\03425c696b26298778a1cf5630dc44e8.php(126): route('contact.index')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\storage\\framework\\views\\f944f52934cc4b7997e94e0b9d226266.php(183): Illuminate\\View\\View->render()
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(69): Illuminate\\View\\View->render()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(35): Illuminate\\Http\\Response->setContent(Object(Illuminate\\View\\View))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(918): Illuminate\\Http\\Response->__construct(Object(Illuminate\\View\\View), 200, Array)
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(885): Illuminate\\Routing\\Router::toResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(806): Illuminate\\Routing\\Router->prepareResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(78): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#31 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#32 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#33 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#34 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#35 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#38 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(784): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#39 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(748): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#40 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(737): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#41 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(200): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#42 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#43 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#44 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#45 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#46 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#47 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#49 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#50 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(99): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#52 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#53 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#54 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#59 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#60 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\public\\index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#61 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(16): require_once('C:\\\\laragon\\\\www\\\\...')
+#62 {main}
+"} 
+[2025-12-18 14:12:08] local.ERROR: Route [contact.index] not defined. {"view":{"view":"C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\layouts\\app.blade.php","data":{"errors":"<pre class=sf-dump id=sf-dump-1758110519 data-indent-pad=\"  \"><span class=sf-dump-note>Illuminate\\Support\\ViewErrorBag</span> {<a class=sf-dump-ref>#1048</a><samp data-depth=1 class=sf-dump-expanded>
+  #<span class=sf-dump-protected title=\"Protected property\">bags</span>: []
+</samp>}
+</pre><script>Sfdump(\"sf-dump-1758110519\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+"}},"exception":"[object] (Spatie\\LaravelIgnition\\Exceptions\\ViewException(code: 0): Route [contact.index] not defined. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\UrlGenerator.php:477)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(811): Illuminate\\Routing\\UrlGenerator->route('contact.index', Array, true)
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\layouts\\app.blade.php(122): route('contact.index')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\auth\\login.blade.php(92): Illuminate\\View\\View->render()
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(69): Illuminate\\View\\View->render()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(35): Illuminate\\Http\\Response->setContent(Object(Illuminate\\View\\View))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(918): Illuminate\\Http\\Response->__construct(Object(Illuminate\\View\\View), 200, Array)
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(885): Illuminate\\Routing\\Router::toResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(806): Illuminate\\Routing\\Router->prepareResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\app\\Http\\Middleware\\RedirectIfAuthenticated.php(30): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): App\\Http\\Middleware\\RedirectIfAuthenticated->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(78): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#31 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#32 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#33 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#34 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#35 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#38 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#39 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#40 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(784): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#41 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(748): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#42 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(737): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#43 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(200): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#44 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#45 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#46 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#47 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#49 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#50 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#52 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#53 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(99): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#54 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#59 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#60 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#61 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#62 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\public\\index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#63 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(16): require_once('C:\\\\laragon\\\\www\\\\...')
+#64 {main}
+
+[previous exception] [object] (Symfony\\Component\\Routing\\Exception\\RouteNotFoundException(code: 0): Route [contact.index] not defined. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\UrlGenerator.php:477)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(811): Illuminate\\Routing\\UrlGenerator->route('contact.index', Array, true)
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\storage\\framework\\views\\03425c696b26298778a1cf5630dc44e8.php(126): route('contact.index')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\storage\\framework\\views\\a7be6a8d3fcab15c9936f7876dbaf13a.php(121): Illuminate\\View\\View->render()
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(69): Illuminate\\View\\View->render()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(35): Illuminate\\Http\\Response->setContent(Object(Illuminate\\View\\View))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(918): Illuminate\\Http\\Response->__construct(Object(Illuminate\\View\\View), 200, Array)
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(885): Illuminate\\Routing\\Router::toResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(806): Illuminate\\Routing\\Router->prepareResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\app\\Http\\Middleware\\RedirectIfAuthenticated.php(30): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): App\\Http\\Middleware\\RedirectIfAuthenticated->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(78): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#31 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#32 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#33 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#34 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#35 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#38 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#39 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#40 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(784): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#41 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(748): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#42 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(737): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#43 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(200): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#44 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#45 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#46 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#47 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#49 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#50 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#52 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#53 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(99): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#54 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#59 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#60 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#61 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#62 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\public\\index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#63 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(16): require_once('C:\\\\laragon\\\\www\\\\...')
+#64 {main}
+"} 
+[2025-12-18 14:12:58] local.ERROR: Route [contact.index] not defined. {"view":{"view":"C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\layouts\\app.blade.php","data":{"errors":"<pre class=sf-dump id=sf-dump-1458783183 data-indent-pad=\"  \"><span class=sf-dump-note>Illuminate\\Support\\ViewErrorBag</span> {<a class=sf-dump-ref>#1048</a><samp data-depth=1 class=sf-dump-expanded>
+  #<span class=sf-dump-protected title=\"Protected property\">bags</span>: []
+</samp>}
+</pre><script>Sfdump(\"sf-dump-1458783183\", {\"maxDepth\":3,\"maxStringLength\":160})</script>
+"}},"exception":"[object] (Spatie\\LaravelIgnition\\Exceptions\\ViewException(code: 0): Route [contact.index] not defined. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\UrlGenerator.php:477)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(811): Illuminate\\Routing\\UrlGenerator->route('contact.index', Array, true)
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\layouts\\app.blade.php(122): route('contact.index')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\resources\\views\\auth\\login.blade.php(92): Illuminate\\View\\View->render()
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(69): Illuminate\\View\\View->render()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(35): Illuminate\\Http\\Response->setContent(Object(Illuminate\\View\\View))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(918): Illuminate\\Http\\Response->__construct(Object(Illuminate\\View\\View), 200, Array)
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(885): Illuminate\\Routing\\Router::toResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(806): Illuminate\\Routing\\Router->prepareResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\app\\Http\\Middleware\\RedirectIfAuthenticated.php(30): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): App\\Http\\Middleware\\RedirectIfAuthenticated->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(78): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#31 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#32 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#33 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#34 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#35 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#38 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#39 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#40 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(784): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#41 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(748): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#42 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(737): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#43 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(200): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#44 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#45 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#46 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#47 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#49 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#50 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#52 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#53 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(99): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#54 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#59 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#60 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#61 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#62 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\public\\index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#63 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(16): require_once('C:\\\\laragon\\\\www\\\\...')
+#64 {main}
+
+[previous exception] [object] (Symfony\\Component\\Routing\\Exception\\RouteNotFoundException(code: 0): Route [contact.index] not defined. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\UrlGenerator.php:477)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(811): Illuminate\\Routing\\UrlGenerator->route('contact.index', Array, true)
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\storage\\framework\\views\\03425c696b26298778a1cf5630dc44e8.php(126): route('contact.index')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\storage\\framework\\views\\a7be6a8d3fcab15c9936f7876dbaf13a.php(121): Illuminate\\View\\View->render()
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(123): require('C:\\\\laragon\\\\www\\\\...')
+#11 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Filesystem\\Filesystem.php(124): Illuminate\\Filesystem\\Filesystem::Illuminate\\Filesystem\\{closure}()
+#12 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\PhpEngine.php(58): Illuminate\\Filesystem\\Filesystem->getRequire('C:\\\\laragon\\\\www\\\\...', Array)
+#13 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Engines\\CompilerEngine.php(72): Illuminate\\View\\Engines\\PhpEngine->evaluatePath('C:\\\\laragon\\\\www\\\\...', Array)
+#14 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(207): Illuminate\\View\\Engines\\CompilerEngine->get('C:\\\\laragon\\\\www\\\\...', Array)
+#15 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(190): Illuminate\\View\\View->getContents()
+#16 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\View.php(159): Illuminate\\View\\View->renderContents()
+#17 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(69): Illuminate\\View\\View->render()
+#18 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Response.php(35): Illuminate\\Http\\Response->setContent(Object(Illuminate\\View\\View))
+#19 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(918): Illuminate\\Http\\Response->__construct(Object(Illuminate\\View\\View), 200, Array)
+#20 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(885): Illuminate\\Routing\\Router::toResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#21 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(806): Illuminate\\Routing\\Router->prepareResponse(Object(Illuminate\\Http\\Request), Object(Illuminate\\View\\View))
+#22 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\app\\Http\\Middleware\\RedirectIfAuthenticated.php(30): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): App\\Http\\Middleware\\RedirectIfAuthenticated->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(78): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#31 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#32 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#33 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#34 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#35 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(67): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#38 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#39 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#40 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(784): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#41 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(748): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#42 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(737): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#43 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(200): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#44 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(144): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#45 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#46 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#47 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#49 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#50 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#52 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#53 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(99): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#54 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(183): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#59 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(119): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#60 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#61 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#62 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\public\\index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#63 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(16): require_once('C:\\\\laragon\\\\www\\\\...')
+#64 {main}
+"} 
+[2025-12-18 14:19:32] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\ArgvInput.php:223)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption('columns', 'method,uri,name')
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption('--columns=metho...')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken('--columns=metho...', true)
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\Input.php(56): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Command\\Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind(Object(Symfony\\Component\\Console\\Input\\InputDefinition))
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Command.php(181): Symfony\\Component\\Console\\Command\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Illuminate\\Console\\OutputStyle))
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(1106): Illuminate\\Console\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(324): Symfony\\Component\\Console\\Application->doRunCommand(Object(Illuminate\\Foundation\\Console\\RouteListCommand), Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(175): Symfony\\Component\\Console\\Application->doRun(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console\\Kernel.php(201): Symfony\\Component\\Console\\Application->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#11 {main}
+"} 
+[2025-12-18 14:40:04] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\ArgvInput.php:223)
+[stacktrace]
+#0 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption('columns', 'method,uri,name')
+#1 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption('--columns=metho...')
+#2 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken('--columns=metho...', true)
+#3 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Input\\Input.php(56): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Command\\Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind(Object(Symfony\\Component\\Console\\Input\\InputDefinition))
+#5 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Command.php(181): Symfony\\Component\\Console\\Command\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Illuminate\\Console\\OutputStyle))
+#6 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(1106): Illuminate\\Console\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#7 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(324): Symfony\\Component\\Console\\Application->doRunCommand(Object(Illuminate\\Foundation\\Console\\RouteListCommand), Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#8 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\symfony\\console\\Application.php(175): Symfony\\Component\\Console\\Application->doRun(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#9 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console\\Kernel.php(201): Symfony\\Component\\Console\\Application->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#10 C:\\laragon\\www\\fullstack-PT_Murni\\modular-laravel-app\\artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#11 {main}
+"} 
